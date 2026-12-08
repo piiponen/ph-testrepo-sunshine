@@ -1,0 +1,7 @@
+- hosts: localhost
+  tasks:
+    - name: Change README.md content
+      copy:
+        dest: ../README.md
+        content: |
+          mikkäkö?
